@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angela Ogechi Nwamuo — Data-Driven Growth Strategist</title>
+    <meta name="description"
+        content="Portfolio of Angela Ogechi Nwamuo — a data-driven growth strategist, content operations specialist, and virtual assistant helping brands scale through organic growth." />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- ═══════════════════════════════════════════
+     NAVIGATION
+     ═══════════════════════════════════════════ -->
+    <nav id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+            <!-- Logo -->
+            <a href="#hero" class="font-display text-2xl font-bold tracking-tight text-slate-800">
+                Angela<span class="text-slate-400">.</span>
+            </a>
+
+            <!-- Desktop links -->
+            <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <li><a href="#about" class="nav-link hover:text-slate-900 transition-colors">About</a></li>
+                <li><a href="#gallery" class="nav-link hover:text-slate-900 transition-colors">Gallery</a></li>
+                <li><a href="#contact" class="nav-link hover:text-slate-900 transition-colors">Contact</a></li>
+                <li>
+                    <a href="My wife Asset/Angela-Ogechi-Nwamuo-FlowCV-Resume-20251105.pdf" target="_blank"
+                        class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-800 text-white text-xs font-semibold hover:bg-slate-700 transition-colors">
+                        <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                        Resume
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Mobile menu button -->
+            <button id="menu-toggle"
+                class="md:hidden w-10 h-10 rounded-lg flex items-center justify-center text-slate-700 hover:bg-slate-100 transition"
+                aria-label="Toggle menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile dropdown -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white/95 backdrop-blur-lg border-t border-slate-100">
+            <ul class="flex flex-col items-center gap-6 py-8 text-base font-medium text-slate-600">
+                <li><a href="#about" class="mobile-link hover:text-slate-900 transition-colors">About</a></li>
+                <li><a href="#gallery" class="mobile-link hover:text-slate-900 transition-colors">Gallery</a></li>
+                <li><a href="#contact" class="mobile-link hover:text-slate-900 transition-colors">Contact</a></li>
+                <li>
+                    <a href="My wife Asset/Angela-Ogechi-Nwamuo-FlowCV-Resume-20251105.pdf" target="_blank"
+                        class="mobile-link inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-slate-800 text-white text-sm font-semibold">
+                        <i data-lucide="file-text" class="w-4 h-4"></i>
+                        View Resume
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════════ -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pt-20">
+        <!-- Decorative blobs -->
+        <div
+            class="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-gradient-to-br from-slate-200/40 to-stone-200/40 blur-3xl">
+        </div>
+        <div
+            class="absolute -bottom-40 -left-40 w-[600px] h-[600px] rounded-full bg-gradient-to-tr from-slate-100/50 to-stone-200/30 blur-3xl">
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12 items-center w-full">
+            <!-- Text -->
+            <div class="space-y-8 text-center lg:text-left">
+                <div
+                    class="inline-block px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-xs font-semibold tracking-wider uppercase">
+                    Data-Driven Growth Strategist
+                </div>
+                <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] text-slate-900">
+                    Hi, I'm<br />
+                    <span class="gradient-text">Angela Ogechi</span><br />
+                    <span class="text-slate-500">Nwamuo</span>
+                </h1>
+                <p class="text-slate-500 text-lg max-w-lg mx-auto lg:mx-0 leading-relaxed">
+                    Turning data into stories that grow brands organically. Content strategy, SEO, and operations
+                    expertise that delivers measurable results.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#gallery"
+                        class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-slate-800 to-slate-700 text-white font-semibold text-sm shadow-lg shadow-slate-300 hover:shadow-slate-400 hover:-translate-y-0.5 transition-all duration-300">
+                        View My Work
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#contact"
+                        class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border-2 border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Photo -->
+            <div class="flex justify-center lg:justify-end">
+                <div class="relative">
+                    <!-- Decorative ring -->
+                    <div
+                        class="absolute -inset-6 rounded-full border-2 border-dashed border-slate-200 animate-[spin_30s_linear_infinite]">
+                    </div>
+                    <div
+                        class="hero-float relative w-72 h-72 sm:w-96 sm:h-96 rounded-full overflow-hidden ring-4 ring-slate-200 ring-offset-4 ring-offset-stone-50 shadow-2xl shadow-slate-200">
+                        <img src="My wife Asset/Profile picture.jpg" alt="Angela Ogechi Nwamuo"
+                            class="w-full h-full object-cover object-top" />
+                    </div>
+                    <!-- Floating badges -->
+                    <div
+                        class="absolute -bottom-2 -left-4 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3 border border-slate-100">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center">
+                            <i data-lucide="trending-up" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400 font-medium">Organic Growth</p>
+                            <p class="text-sm font-bold text-slate-800">+120%</p>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute -top-2 -right-4 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3 border border-slate-100">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-500 to-slate-600 flex items-center justify-center">
+                            <i data-lucide="bar-chart-3" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400 font-medium">Content ROI</p>
+                            <p class="text-sm font-bold text-slate-700">85% ↑</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-slate-300">
+            <span class="text-xs font-medium tracking-widest uppercase">Scroll</span>
+            <div class="w-5 h-9 rounded-full border-2 border-slate-200 flex items-start justify-center p-1">
+                <div class="w-1.5 h-1.5 rounded-full bg-slate-400 animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     ABOUT
+     ═══════════════════════════════════════════ -->
+    <section id="about" class="py-28 lg:py-36">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <!-- Section label -->
+            <div class="reveal text-center mb-16">
+                <span class="text-xs font-semibold tracking-[.25em] uppercase text-slate-400">Get to know me</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-slate-900 mt-3">About <span
+                        class="gradient-text">Angela</span></h2>
+            </div>
+
+            <div class="reveal grid lg:grid-cols-5 gap-14 items-center">
+                <!-- Photo -->
+                <div class="lg:col-span-2 flex justify-center">
+                    <div class="relative">
+                        <div
+                            class="absolute -inset-4 bg-gradient-to-br from-slate-100 to-stone-100 rounded-3xl rotate-3">
+                        </div>
+                        <img src="My wife Asset/image6.jpg" alt="Angela portrait"
+                            class="relative w-full max-w-sm rounded-3xl shadow-xl object-cover aspect-[3/4]" />
+                    </div>
+                </div>
+
+                <!-- Bio content -->
+                <div class="lg:col-span-3 space-y-6">
+                    <p class="text-lg leading-relaxed text-slate-700">
+                        I'm <strong class="text-slate-900">Angela Ogechi Nwamuo</strong> — a data-driven growth
+                        strategist and content operations specialist passionate about helping brands tell their story
+                        and
+                        scale through organic channels.
+                    </p>
+                    <p class="text-base leading-relaxed text-slate-500">
+                        With a strong foundation in SEO, content strategy, and workflow automation, I combine creativity
+                        with analytics to craft strategies that don't just look great — they deliver real, measurable
+                        results. From editorial calendar management to keyword opportunity analysis, I bring structure
+                        and insight to every project I touch.
+                    </p>
+                    <p class="text-base leading-relaxed text-slate-500">
+                        When I'm not optimizing content pipelines, you'll find me exploring art galleries, connecting
+                        with creative communities, and drawing inspiration from the world around me.
+                    </p>
+
+                    <!-- Resume buttons -->
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <a href="My wife Asset/Angela-Ogechi-Nwamuo-FlowCV-Resume-20251105.pdf" target="_blank"
+                            class="resume-btn resume-btn-primary">
+                            <i data-lucide="eye" class="w-4 h-4"></i>
+                            View Resume
+                        </a>
+                        <a href="My wife Asset/Angela-Ogechi-Nwamuo-FlowCV-Resume-20251105.pdf" download
+                            class="resume-btn resume-btn-outline">
+                            <i data-lucide="download" class="w-4 h-4"></i>
+                            Download Resume
+                        </a>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="pt-4 flex flex-wrap gap-2">
+                        <span class="skill-tag">Content Strategy</span>
+                        <span class="skill-tag">SEO & Organic Growth</span>
+                        <span class="skill-tag">Data Analytics</span>
+                        <span class="skill-tag">Workflow Automation</span>
+                        <span class="skill-tag">Virtual Assistance</span>
+                        <span class="skill-tag">Editorial Planning</span>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="pt-6 grid grid-cols-3 gap-4">
+                        <div class="stat-card rounded-2xl p-5 text-center">
+                            <p class="font-display text-3xl font-bold gradient-text">85%</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Traffic Growth</p>
+                        </div>
+                        <div class="stat-card rounded-2xl p-5 text-center">
+                            <p class="font-display text-3xl font-bold gradient-text">120+</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Projects Delivered</p>
+                        </div>
+                        <div class="stat-card rounded-2xl p-5 text-center">
+                            <p class="font-display text-3xl font-bold gradient-text">450+</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Keywords Ranked</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY
+     ═══════════════════════════════════════════ -->
+    <section id="gallery" class="py-28 lg:py-36 bg-gradient-to-b from-stone-50 to-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="reveal text-center mb-16">
+                <span class="text-xs font-semibold tracking-[.25em] uppercase text-slate-400">Portfolio &
+                    Moments</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-slate-900 mt-3">My <span
+                        class="gradient-text">Gallery</span></h2>
+                <p class="text-slate-400 mt-4 max-w-xl mx-auto">A curated collection of my professional work,
+                    data-driven case studies, and personal moments that tell my story.</p>
+            </div>
+
+            <!-- Filter buttons -->
+            <div class="reveal flex flex-wrap justify-center gap-3 mb-12">
+                <button data-filter="all"
+                    class="filter-btn active px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-slate-800 text-white shadow-md">All</button>
+                <button data-filter="portrait"
+                    class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-white text-slate-500 border border-slate-200 hover:text-slate-800">Portraits</button>
+                <button data-filter="work"
+                    class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-white text-slate-500 border border-slate-200 hover:text-slate-800">Work</button>
+                <button data-filter="lifestyle"
+                    class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-white text-slate-500 border border-slate-200 hover:text-slate-800">Lifestyle</button>
+            </div>
+
+            <!-- Masonry grid -->
+            <div class="reveal gallery-grid" id="gallery-grid">
+                <!-- Portraits -->
+                <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+                    <img src="My wife Asset/Profile picture.jpg" alt="Professional portrait" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Professional Portrait</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+                    <img src="My wife Asset/image2.jpg" alt="Studio portrait" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Elegance</span></div>
+                </div>
+                <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+                    <img src="My wife Asset/image6.jpg" alt="Brown tones portrait" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Warm Tones</span></div>
+                </div>
+                <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+                    <img src="My wife Asset/Gemini_Generated_Image_77723c77723c7772.png" alt="Creative portrait"
+                        loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Creative Moods</span></div>
+                </div>
+                <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+                    <img src="My wife Asset/Gemini_Genera.png.png" alt="Artistic B&W portrait" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Noir Series</span></div>
+                </div>
+
+                <!-- Work / Portfolio pieces -->
+                <div class="gallery-item" data-category="work" onclick="openLightbox(this)">
+                    <img src="My wife Asset/p1.jpg" alt="Content Ops Hub dashboard" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Content Ops Hub</span></div>
+                </div>
+                <div class="gallery-item" data-category="work" onclick="openLightbox(this)">
+                    <img src="My wife Asset/p2.jpg" alt="Data-Driven Growth Portfolio" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Growth Portfolio</span></div>
+                </div>
+                <div class="gallery-item" data-category="work" onclick="openLightbox(this)">
+                    <img src="My wife Asset/p3.jpg" alt="Content Strategy Impact" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Strategy Impact</span></div>
+                </div>
+                <div class="gallery-item" data-category="work" onclick="openLightbox(this)">
+                    <img src="My wife Asset/p4.jpg" alt="Organic Growth Strategy" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Organic Growth</span></div>
+                </div>
+
+                <!-- Lifestyle -->
+                <div class="gallery-item" data-category="lifestyle" onclick="openLightbox(this)">
+                    <img src="My wife Asset/image1.jpg" alt="Art gallery visit" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Art Gallery Visit</span></div>
+                </div>
+                <div class="gallery-item" data-category="lifestyle" onclick="openLightbox(this)">
+                    <img src="My wife Asset/image3.jpg" alt="CSN team photo" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Team Collaboration</span></div>
+                </div>
+                <div class="gallery-item" data-category="lifestyle" onclick="openLightbox(this)">
+                    <img src="My wife Asset/image4.jpg" alt="Relaxing at the lounge" loading="lazy" />
+                    <div class="overlay"><span class="text-white text-sm font-medium">Creative Spaces</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     CONTACT
+     ═══════════════════════════════════════════ -->
+    <section id="contact" class="py-28 lg:py-36">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="reveal text-center mb-16">
+                <span class="text-xs font-semibold tracking-[.25em] uppercase text-slate-400">Let's connect</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-slate-900 mt-3">Get in <span
+                        class="gradient-text">Touch</span></h2>
+                <p class="text-slate-400 mt-4 max-w-xl mx-auto">Have a project in mind or just want to say hello? I'd
+                    love to hear from you.</p>
+            </div>
+
+            <div class="reveal max-w-4xl mx-auto grid md:grid-cols-5 gap-10">
+                <!-- Info cards -->
+                <div class="md:col-span-2 space-y-6">
+                    <a href="mailto:Angela.nwamuo94@gmail.com"
+                        class="block bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 no-underline">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center mb-4">
+                            <i data-lucide="mail" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800 mb-1">Email</h3>
+                        <p class="text-sm text-slate-400">Angela.nwamuo94@gmail.com</p>
+                    </a>
+                    <a href="https://www.google.com/maps/place/Lagos,+Nigeria" target="_blank"
+                        class="block bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 no-underline">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-gradient-to-br from-slate-500 to-slate-600 flex items-center justify-center mb-4">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800 mb-1">Location</h3>
+                        <p class="text-sm text-slate-400">Lagos, Nigeria →</p>
+                    </a>
+
+                    <!-- Social links -->
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="https://www.instagram.com/Angela.o.nwamuo" target="_blank"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://x.com/AngelaONwamuo" target="_blank"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="X">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="tel:+2348107610668"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="Phone">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </a>
+                        <a href="mailto:Angela.nwamuo94@gmail.com"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="Email">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="LinkedIn">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#"
+                            class="w-11 h-11 rounded-xl bg-white border border-slate-150 flex items-center justify-center text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-800 transition-all duration-300 shadow-sm"
+                            aria-label="GitHub">
+                            <i data-lucide="github" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact form — submits via email -->
+                <form id="contact-form" action="https://formsubmit.co/b513f5d060a4136ee40de3231663f2a8" method="POST"
+                    class="md:col-span-3 bg-white rounded-3xl p-8 border border-slate-100 shadow-lg space-y-5">
+                    <!-- FormSubmit config: disable captcha, stay on same page -->
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_next" value="" />
+                    <input type="hidden" name="_subject" value="New message from your portfolio" />
+                    <input type="text" name="_honey" style="display:none" />
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                                for="form-name">Name</label>
+                            <input id="form-name" name="name" type="text" required placeholder="Your name"
+                                class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-800 placeholder:text-slate-300 text-sm focus:outline-none focus:border-slate-400 transition-all" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                                for="form-email">Email</label>
+                            <input id="form-email" name="email" type="email" required placeholder="your@email.com"
+                                class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-800 placeholder:text-slate-300 text-sm focus:outline-none focus:border-slate-400 transition-all" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                            for="form-subject">Subject</label>
+                        <input id="form-subject" name="subject" type="text" required placeholder="What's this about?"
+                            class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-800 placeholder:text-slate-300 text-sm focus:outline-none focus:border-slate-400 transition-all" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                            for="form-message">Message</label>
+                        <textarea id="form-message" name="message" rows="5" required
+                            placeholder="Tell me about your project…"
+                            class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-800 placeholder:text-slate-300 text-sm focus:outline-none focus:border-slate-400 transition-all resize-none"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full py-3.5 rounded-xl bg-gradient-to-r from-slate-800 to-slate-700 text-white font-semibold text-sm shadow-lg shadow-slate-200 hover:shadow-slate-300 hover:-translate-y-0.5 transition-all duration-300 flex items-center justify-center gap-2">
+                        Send Message
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════ -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <span class="font-display text-xl font-bold text-white">Angela<span
+                        class="text-slate-500">.</span></span>
+            </div>
+            <p class="text-sm">&copy; 2025 Angela Ogechi Nwamuo. All rights reserved.</p>
+            <a href="#hero"
+                class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-slate-800 transition-colors"
+                aria-label="Back to top">
+                <i data-lucide="arrow-up" class="w-4 h-4 text-slate-400"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════
+     LIGHTBOX MODAL
+     ═══════════════════════════════════════════ -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button
+            class="absolute top-6 right-6 w-12 h-12 rounded-full bg-white/10 backdrop-blur flex items-center justify-center text-white hover:bg-white/20 transition"
+            onclick="closeLightbox()" aria-label="Close lightbox">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <button id="lb-prev"
+            class="absolute left-4 md:left-8 w-12 h-12 rounded-full bg-white/10 backdrop-blur flex items-center justify-center text-white hover:bg-white/20 transition"
+            onclick="event.stopPropagation(); navigateLightbox(-1)" aria-label="Previous image">
+            <i data-lucide="chevron-left" class="w-6 h-6"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Gallery full view" />
+        <button id="lb-next"
+            class="absolute right-4 md:right-8 w-12 h-12 rounded-full bg-white/10 backdrop-blur flex items-center justify-center text-white hover:bg-white/20 transition"
+            onclick="event.stopPropagation(); navigateLightbox(1)" aria-label="Next image">
+            <i data-lucide="chevron-right" class="w-6 h-6"></i>
+        </button>
+    </div>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
